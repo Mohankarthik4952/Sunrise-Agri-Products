@@ -409,7 +409,9 @@ I can review your request and send a GitHub collaborator invitation where approp
 
 ## 13. Developer Information
 
-**Developer:** Mohan
+**Developer:** Mohan Karthik Ghanta
+
+**Email:** mohankarthikghanta9989@gmail.com
 
 **Project Name:** Sunrise Agri Products
 
